@@ -1,0 +1,19 @@
+{
+  "name": "wwatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Poll an address balance over JSON-RPC and log deltas",
+  "author": "Logan Ellis",
+  "bin": {
+    "wwatch": "./src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/",
+    "check": "node --experimental-strip-types --check src/cli.ts"
+  }
+}
